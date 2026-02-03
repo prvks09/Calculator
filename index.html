@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body>
+    <section class="main-container">
+      <section class="calc-box">
+        <div class="heading">Calculator</div>
+        <input id="display" type="text" readonly />
+        <section class="keyInputs">
+          <button onclick="displayValue(this)">1</button>
+
+          <button onclick="displayValue(this)">2</button>
+
+          <button onclick="displayValue(this)">3</button>
+
+          <button onclick="displayValue(this)" class="operator">+</button>
+
+          <button onclick="displayValue(this)">4</button>
+
+          <button onclick="displayValue(this)">5</button>
+
+          <button onclick="displayValue(this)">6</button>
+
+          <button onclick="displayValue(this)" class="operator">-</button>
+
+          <button onclick="displayValue(this)">7</button>
+
+          <button onclick="displayValue(this)">8</button>
+
+          <button onclick="displayValue(this)">9</button>
+
+          <button onclick="displayValue(this)" class="operator">*</button>
+
+          <button onclick="displayValue(this)">0</button>
+
+          <button onclick="displayValue(this)">.</button>
+
+          <button onclick="displayValue(this)">=</button>
+
+          <button onclick="displayValue(this)" class="operator">/</button>
+
+          <button class="clr" onclick="displayValue(this)">Clear</button>
+        </section>
+      </section>
+    </section>
+    <script src="app.js"></script>
+  </body>
+</html>
